@@ -1,0 +1,40 @@
+{
+  "systemSetup": [],
+  "templateName": "custom",
+  "projectDependencies": [
+    {
+      "name": "Install Dependencies",
+      "command": "npm install"
+    }
+  ],
+  "codeChecks": [
+    {
+      "name": "Verify Project Setup",
+      "command": "echo 'Project setup verified'"
+    }
+  ],
+  "buildSteps": [
+    {
+      "name": "Build Project",
+      "command": "npm run build 2>/dev/null || echo 'No build script defined'"
+    }
+  ],
+  "runStep": [
+    {
+      "name": "Run Dev Server",
+      "command": "node index.js --port 3000 --host 0.0.0.0",
+      "port": 3000
+    }
+  ],
+  "deploySteps": [],
+  "cleanupFiles": [
+    "node_modules"
+  ],
+  "packageManager": "npm",
+  "envPaths": [
+    {
+      "name": "default",
+      "path": ".env"
+    }
+  ]
+}

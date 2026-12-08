@@ -1,0 +1,12 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo 'No dev script defined'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
